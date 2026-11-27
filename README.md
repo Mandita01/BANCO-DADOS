@@ -192,6 +192,13 @@ https://github.com/Mandita01/BANCO-DADOS/raw/refs/heads/main/Expectativa%20M%C3%
 
 [![Screenshot](https://github.com/Mandita01/BANCO-DADOS/raw/09f17d7d39a6d7ef46f56750d71c9f6e7a5890ed/Captura%20de%20tela%202026-11-17%20170553.png)](https://github.com/Mandita01/BANCO-DADOS/blob/09f17d7d39a6d7ef46f56750d71c9f6e7a5890ed/Captura%20de%20tela%202026-11-17%20170553.png)
 
+---
+###Mapa de Localização das Bandeiras###
+<img width="1130" height="625" alt="image" src="https://github.com/user-attachments/assets/e236b000-4740-44f7-b42c-031033bcd9fa" />
+
+https://static.todamateria.com.br/upload/di/st/distritofederalbandeira2-0-cke.jpg
+
+<img width="378" height="692" alt="image" src="https://github.com/user-attachments/assets/4bcec067-dfa0-402c-836c-610613a9cb04" />
 
 ## ✅ Conclusão
 
