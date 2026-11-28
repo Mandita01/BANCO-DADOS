@@ -200,6 +200,11 @@ https://static.todamateria.com.br/upload/di/st/distritofederalbandeira2-0-cke.jp
 
 <img width="378" height="692" alt="image" src="https://github.com/user-attachments/assets/4bcec067-dfa0-402c-836c-610613a9cb04" />
 
+###
+
+<img width="1095" height="776" alt="image" src="https://github.com/user-attachments/assets/4b92190d-c2c1-448e-9e50-886dcf23b7ea" />
+
+
 ## ✅ Conclusão
 
 O repositório demonstra a aplicação de técnicas de coleta, organização e visualização de dados em contextos reais, mostrando como informações aparentemente simples podem gerar insights valiosos quando analisadas de forma estruturada e contextualizada.
