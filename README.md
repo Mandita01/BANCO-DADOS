@@ -14,19 +14,22 @@ Link da apresentação: https://canva.link/vsisozhdhfrskks
 
 ## 📊 Projeto PROCON
 
-Este projeto tem como objetivo explorar e compreender dados abertos do PROCON com foco em identificar padrões, tendências e indicadores relevantes sobre denúncias e conflitos de consumo. A análise foi estruturada para transformar dados brutos em informações úteis para tomada de decisão e entendimento do cenário de consumo.
+Este projeto utiliza dados públicos do PROCON para analisar denúncias e conflitos de consumo. A partir da organização dos dados e da construção de dashboards, buscamos identificar padrões regionais, temporais e por categoria.
 
-### Objetivo geral
+### Objetivos
+
 - Explorar e organizar os dados do PROCON;
-- Visualizar indicadores relevantes em dashboard;
-- Identificar regiões, categorias e recorrências nas denúncias;
-- Transformar dados brutos em informações estratégicas para análise.
+- Desenvolver visualizações dos principais indicadores;
+- Identificar regiões e categorias com maior ocorrência de denúncias;
+- Comparar a distribuição das reclamações ao longo do tempo;
+- Transformar os dados em informações que apoiem a análise.
 
 ### Fonte dos dados
 - Arquivo principal: `Procon-Dadosdenuncia.xlsx`
 
-### Dashboard principal
+### Análise do dashboard
 
+A primeira visualização apresenta uma visão geral das denúncias registradas no período analisado.
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mandita01/Fonte_inf_BD/main/Captura%20de%20tela%202026-10-02%20145822.png" alt="Dashboard PROCON - visão geral" width="900" />
 </p>
@@ -41,17 +44,28 @@ Perguntas para reflexão:
   <img src="https://raw.githubusercontent.com/Mandita01/Fonte_inf_BD/main/Captura%20de%20tela%202026-10-02%20145901.png" alt="Dashboard PROCON - comparação e indicadores" width="900" />
 </p>
 
-Perguntas para reflexão:
-- Quais indicadores possuem maior variação ao longo do período analisado?
-- Há sazonalidade nas denúncias de consumo?
-- Como as categorias se comparam entre si em termos de volume e recorrência?
-- Quais informações mais chamam atenção para orientar uma análise estratégica?
+**Perguntas para análise:**
+- Quais regiões concentram o maior número de denúncias?
+- Como as reclamações variam ao longo do tempo?
+- Existem categorias que aparecem com maior frequência?
+- Há diferenças relevantes entre regiões ou tipos de consumidor?
+- A distribuição observada pode indicar padrões consistentes ou eventuais limitações nos dados?
+
+A segunda visualização permite comparar indicadores e observar possíveis variações.
+
+**Perguntas para análise:**
+- Quais indicadores apresentam maior variação no período?
+- Existem períodos com aumento ou redução recorrente das denúncias?
+- Como as categorias se comportam em termos de volume e frequência?
+- Quais resultados chamam mais atenção para uma análise estratégica?
+- Os dados disponíveis são suficientes para explicar essas variações?
 
 ### Estrutura do repositório
-- `README.md` — documentação geral do projeto
-- `Procon-Dadosdenuncia.xlsx` — base de dados utilizada na análise
-- `Captura de tela ...png` — imagens do dashboard e evolução do projeto
-- [Procon-Dadosdenuncia.xlsx](https://github.com/Mandita01/Fonte_inf_BD/blob/main/Procon-Dadosdenuncia.xlsx)
+
+- `README.md` — documentação geral do projeto;
+- `Procon-Dadosdenuncia.xlsx` — base de dados utilizada;
+- Arquivos de imagem — capturas dos dashboards e da evolução do projeto;
+- [Base de dados do PROCON](https://github.com/Mandita01/Fonte_inf_BD/blob/main/Procon-Dadosdenuncia.xlsx).(https://github.com/Mandita01/Fonte_inf_BD/blob/main/Procon-Dadosdenuncia.xlsx)
 
 ---
 
@@ -129,6 +143,14 @@ Perguntas para reflexão:
 A análise observa a relação entre a **temperatura** e a **receita das vendas de sorvete**. No gráfico, cada ponto representa um registro: a temperatura aparece no eixo horizontal e a receita, no eixo vertical. A linha de tendência indica uma relação positiva: em geral, temperaturas mais altas estão associadas a receitas maiores.
 
 Isso sugere que o calor pode estar relacionado ao aumento das vendas, mas não prova que seja a única causa. Promoções, localização e quantidade de clientes também podem influenciar os resultados. A moeda usada para registrar a receita deve ser confirmada na fonte dos dados.
+
+**Perguntas para análise:**
+- Como a receita varia conforme a temperatura?
+- Existe uma tendência clara ou há grande dispersão entre os registros?
+- Há pontos que destoam do padrão observado?
+- Outros fatores, como promoções e localização, podem explicar parte das variações?
+- Que dados adicionais ajudariam a confirmar ou rejeitar essa hipótese?
+
 -Imagem Ice-Crean-''COLAB''
 -Grafíco de Temperatura da Sorveteria
 </head>
@@ -160,6 +182,9 @@ Isso sugere que o calor pode estar relacionado ao aumento das vendas, mas não p
 </html>
 
 ---
+## 🧾 Resumo dos projetos
+
+O repositório reúne análises de dados públicos e privados, visualizações em diferentes ferramentas e interpretações voltadas a contextos acadêmicos e práticos. Os projetos demonstram como a coleta, o tratamento e a representação dos dados podem contribuir para a identificação de padrões e para a tomada de decisões informadas.
 Prova da Adriana de Power Bii
 <figure>
   <a href="Captura%20de%20tela%202026-11-13%20214421.png" target="_blank" rel="noopener">
@@ -167,6 +192,13 @@ Prova da Adriana de Power Bii
   </a>
   <figcaption>Captura de tela — 13/11/2026, 21:44</figcaption>
 </figure>
+
+
+[Baixar a prova da Amanda](https://github.com/Mandita01/BANCO-DADOS/blob/main/Prova-Amanda.pbix)
+
+---
+
+## 🏭 Mapa demonstrativo da localização das indústrias
 ## 🧾 Resumo dos Projetos
 
 Este projeto reúne análise de dados públicos, visualização de indicadores e interpretação de padrões em diferentes contextos, e dados estratégicos para suporte e tomada de decisões informadas.
@@ -182,22 +214,54 @@ Este projeto reúne análise de dados públicos, visualização de indicadores e
     width="900"
   />
 </p>
+A visualização apresenta a distribuição geográfica das indústrias e permite comparar a concentração de estabelecimentos entre diferentes regiões.
 
-Com este Gráfico podemos fazer uma comparação do crescimento industrial em com
+**Perguntas para análise:**
+- Em quais regiões há maior concentração industrial?
+- A distribuição das indústrias é uniforme ou existem áreas com maior destaque?
+- Que fatores podem influenciar essa concentração?
+- Como esses dados podem apoiar o planejamento econômico e regional?
+- Quais informações poderiam ser acrescentadas para uma comparação ao longo do tempo?
 ---
-### Idade Média de União de Homens , Mulheres e Homoafetivo
+## 💍 Idade média de união
+Este projeto apresenta dados sobre a idade média de união de homens, mulheres e pessoas em relações homoafetivas. A visualização permite comparar os valores e observar possíveis diferenças entre os grupos.
+
 Link direto para baixar o arquivo:
+
+[Baixar o arquivo Expectativa Média de União.pbix](https://github.com/Mandita01/BANCO-DADOS/raw/refs/heads/main/Expectativa%20M%C3%A9dia%20de%20uni%C3%A3o.pbix)
+
+**Perguntas para análise:**
+- Quais grupos apresentam maior ou menor idade média de união?
+- Existem diferenças relevantes entre as categorias apresentadas?
+- Como os dados podem ser interpretados sem reforçar estereótipos?
+- Que fatores sociais ou históricos podem estar associados às diferenças observadas?
+- Os dados disponíveis permitem identificar tendências ou apenas comparar grupos?
 
 https://github.com/Mandita01/BANCO-DADOS/raw/refs/heads/main/Expectativa%20M%C3%A9dia%20de%20uni%C3%A3o.pbix
 
 [![Screenshot](https://github.com/Mandita01/BANCO-DADOS/raw/09f17d7d39a6d7ef46f56750d71c9f6e7a5890ed/Captura%20de%20tela%202026-11-17%20170553.png)](https://github.com/Mandita01/BANCO-DADOS/blob/09f17d7d39a6d7ef46f56750d71c9f6e7a5890ed/Captura%20de%20tela%202026-11-17%20170553.png)
 
 ---
----
-### Gráfico Feito no KOLAB - Horas de Estudo X Notas Final dos Alunos
+## 📚 Horas de estudo e notas dos alunos
+
+A análise relaciona o número de horas de estudo à pontuação obtida no exame por 201 alunos. O gráfico apresenta uma linha de tendência associada aos dados observados.
+
+O coeficiente de correlação obtido foi $r = 0,77$, indicando uma correlação positiva forte. Isso significa que, neste conjunto de dados, maiores tempos de estudo tendem a estar associados a notas mais altas.
+
+A inclinação da reta foi de aproximadamente 1,63 ponto: em média, cada hora adicional de estudo aparece associada a um aumento de cerca de 1,63 ponto na nota, entre os alunos analisados.
+
  
 <img width="790" height="507" alt="Captura de tela 2026-11-30 012259" src="https://github.com/user-attachments/assets/61f52079-b0cc-4b1a-aedf-e2ed6e2642e9" />
  https://colab.research.google.com/drive/1bRLguxCtFiXywKIMGUtm_VVavyQiqxXj#scrollTo=48c16caf&fullscreenOutput=true
+ 
+ **Perguntas para análise:**
+- Qual tendência pode ser observada entre as horas de estudo e a pontuação?
+- Existem alunos cujos resultados se afastam da tendência geral?
+- Que outros fatores podem influenciar o desempenho no exame?
+- Como interpretar a correlação sem afirmar que ela comprova causalidade?
+- A relação observada pode variar em outros grupos ou contextos?
+
+[Abrir o notebook no Google Colab](https://colab.research.google.com/drive/1bRLguxCtFiXywKIMGUtm_VVavyQiqxXj)
 
 ### GRÁFICO DE DISPERÇÃO COM LINHA DE TENDÊNCIA(REGRESSÃO LINEAR)
 
@@ -211,17 +275,28 @@ CORRELAÇÃO POSITIVA FORTE (r=0,77) Quanto maior o tempo de estudo, maior tende
 #Ganho Médio: A inclinação da reta (1,63) indica que cada 1 hora adicional de estudo está associada a um aumento médio de cerca de 1,63 ponto na nota final.
 
 ---
-###Mapa de Localização das Bandeiras###
+## 🚩 Mapa de localização das bandeiras
+
+O projeto reúne mapas e imagens relacionadas à localização das bandeiras e ao Distrito Federal. A atividade demonstra o uso de recursos visuais na representação de diferentes elementos geográficos e simbólicos.
 
 <img width="2096" height="1168" alt="WhatsApp Image 2026-11-30 at 00 32 09 (1)" src="https://github.com/user-attachments/assets/e0cb0161-94e5-4865-93ff-2292752bead3" />
 
 https://static.todamateria.com.br/upload/di/st/distritofederalbandeira2-0-cke.jpg
 
+**Perguntas para análise:**
+- Como os símbolos e elementos visuais podem ajudar na identificação de uma região?
+- Que relação existe entre a bandeira e os elementos apresentados no mapa?
+- Como outras representações cartográficas poderiam complementar essa informação?
+- Que características do Distrito Federal podem ser destacadas a partir desses recursos?
 ###
+Certificado do Curso Power Bii
 
 <img width="1095" height="776" alt="image" src="https://github.com/user-attachments/assets/4b92190d-c2c1-448e-9e50-886dcf23b7ea" />
 
+---
 
 ## ✅ Conclusão
 
-O repositório demonstra a aplicação de técnicas de coleta, organização e visualização de dados em contextos reais, mostrando como informações aparentemente simples podem gerar insights valiosos quando analisadas de forma estruturada e contextualizada.
+O repositório demonstra a aplicação de técnicas de coleta, organização e visualização de dados em diferentes contextos. Os projetos permitem relacionar informações, identificar tendências e levantar hipóteses relevantes.
+
+As interpretações apresentadas devem considerar a origem dos dados, o período analisado e suas possíveis limitações. Visualizações, correlações e tendências são ferramentas importantes para a análise, mas não devem ser usadas isoladamente como prova de causalidade.
