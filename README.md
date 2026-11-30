@@ -193,6 +193,19 @@ https://github.com/Mandita01/BANCO-DADOS/raw/refs/heads/main/Expectativa%20M%C3%
 [![Screenshot](https://github.com/Mandita01/BANCO-DADOS/raw/09f17d7d39a6d7ef46f56750d71c9f6e7a5890ed/Captura%20de%20tela%202026-11-17%20170553.png)](https://github.com/Mandita01/BANCO-DADOS/blob/09f17d7d39a6d7ef46f56750d71c9f6e7a5890ed/Captura%20de%20tela%202026-11-17%20170553.png)
 
 ---
+---
+### GRÁFICO DE DISPERÇÃO COM LINHA DE TENDÊNCIA(REGRESSÃO LINEAR)
+
+
+<img width="666" height="355" alt="image" src="https://github.com/user-attachments/assets/19f4ae6b-34da-4355-b115-5e61311b7319" />
+
+Cruzando HORAS DE ESTUDO e PONTUAÇÃO NO EXAME para todos os 201 alunos 
+
+#O que o gráfico mostra
+CORRELAÇÃO POSITIVA FORTE (r=0,77) Quanto maior o tempo de estudo, maior tende a ser a nota no exame.
+#Ganho Médio: A inclinação da reta (1,63) indica que cada 1 hora adicional de estudo está associada a um aumento médio de cerca de 1,63 ponto na nota final.
+
+---
 ###Mapa de Localização das Bandeiras###
 <img width="1130" height="625" alt="image" src="https://github.com/user-attachments/assets/e236b000-4740-44f7-b42c-031033bcd9fa" />
 
