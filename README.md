@@ -181,6 +181,10 @@ Isso sugere que o calor pode estar relacionado ao aumento das vendas, mas não p
 </body>
 </html>
 
+<img width="1600" height="960" alt="image" src="https://github.com/user-attachments/assets/581ac859-4990-4551-a57a-b9ee836ec826" />
+
+<img width="662" height="682" alt="image" src="https://github.com/user-attachments/assets/46352860-3c53-481b-a529-8da7f61ccd8a" />
+
 ---
 ## 🧾 Resumo dos projetos
 
