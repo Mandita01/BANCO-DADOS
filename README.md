@@ -194,6 +194,10 @@ https://github.com/Mandita01/BANCO-DADOS/raw/refs/heads/main/Expectativa%20M%C3%
 
 ---
 ---
+### Gráfico Feito no KOLAB - Horas de Estudo X Notas Final dos Alunos
+
+
+
 ### GRÁFICO DE DISPERÇÃO COM LINHA DE TENDÊNCIA(REGRESSÃO LINEAR)
 
 
