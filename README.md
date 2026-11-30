@@ -207,6 +207,9 @@ CORRELAÇÃO POSITIVA FORTE (r=0,77) Quanto maior o tempo de estudo, maior tende
 
 ---
 ###Mapa de Localização das Bandeiras###
+
+<img width="688" height="569" alt="image" src="https://github.com/user-attachments/assets/124b1f15-9f17-4f76-beb9-359a9fce0ab4" />
+
 <img width="1130" height="625" alt="image" src="https://github.com/user-attachments/assets/e236b000-4740-44f7-b42c-031033bcd9fa" />
 
 https://static.todamateria.com.br/upload/di/st/distritofederalbandeira2-0-cke.jpg
