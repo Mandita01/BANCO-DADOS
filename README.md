@@ -83,6 +83,7 @@ Além do estudo do PROCON, o repositório também contempla uma análise complem
 
 
 ### Análise complementar
+<img width="1068" height="680" alt="Captura de tela 2026-10-02 143002" src="https://github.com/user-attachments/assets/5baba0c0-fa15-42f5-bd92-9dbcfcb71b1f" />
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mandita01/Fonte_inf_BD/main/Captura%20de%20tela%202026-10-02%20143002.png" alt="Imagem adicional da análise de Petrobras e gás natural" width="900" />
