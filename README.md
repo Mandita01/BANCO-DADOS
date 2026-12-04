@@ -285,7 +285,26 @@ Cruzando HORAS DE ESTUDO e PONTUAÇÃO NO EXAME para todos os 201 alunos
 CORRELAÇÃO POSITIVA FORTE (r=0,77) Quanto maior o tempo de estudo, maior tende a ser a nota no exame.
 #Ganho Médio: A inclinação da reta (1,63) indica que cada 1 hora adicional de estudo está associada a um aumento médio de cerca de 1,63 ponto na nota final.
 <img width="1145" height="657" alt="image" src="https://github.com/user-attachments/assets/83121a25-1a7e-4903-bc7a-1343c46a694c" />
+## Análise: horas de estudo, sono e nota final dos alunos
 
+Os dados de 201 alunos indicam uma **correlação positiva forte** entre horas de estudo e pontuação no exame (**r = 0,77**). Em média, cada hora adicional de estudo está associada a um aumento aproximado de **1,63 ponto** na nota final.
+
+Isso significa que os alunos que estudam por mais tempo tendem, em geral, a obter melhores resultados. Entretanto, a correlação não demonstra que estudar mais é a única causa do aumento das notas. Motivação, qualidade do estudo, conhecimento prévio e diferenças individuais também podem influenciar o desempenho.
+
+Também é importante considerar o **sono**, que não deve ser visto apenas como o tempo total dormido. A qualidade e a regularidade do sono podem afetar concentração, memória e retenção. Na prática, dormir bem pode melhorar o aproveitamento das horas de estudo: muitas horas de estudo sem sono adequado podem gerar menor atenção e aprendizado.
+
+Portanto, o melhor resultado provavelmente está relacionado ao equilíbrio entre:
+
+- **tempo dedicado ao estudo;**
+- **qualidade das horas de estudo;**
+- **quantidade e qualidade do sono;**
+- **periodicidade e organização da rotina.**
+
+> Assim, mais horas de estudo podem estar associadas a notas maiores, mas o sono adequado contribui para que esse tempo de estudo resulte em melhor desempenho.
+
+### Conclusão final para o relatório
+
+A análise sugere que um maior número de horas de estudo está relacionado a pontuações mais altas no exame. O coeficiente de correlação de **0,77** confirma uma associação positiva forte, com um ganho médio estimado de **1,63 ponto por hora adicional de estudo**. Ainda assim, essa relação não significa causalidade. Fatores como qualidade do sono, concentração, método de estudo e conhecimentos prévios podem modificar os resultados. Portanto, uma rotina que combine estudo consistente com horas suficientes de sono tende a oferecer melhores condições para alcançar uma nota final elevada.
 ---
 ## 🚩 Mapa de localização das bandeiras
 
