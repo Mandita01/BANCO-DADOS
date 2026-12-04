@@ -79,6 +79,8 @@ Além do estudo do PROCON, o repositório também contempla uma análise complem
 - `dados_petrobras_gas/README.md` — documentação dos gráficos e dados;
 - `dados_petrobras_gas/adesao_decreto_1563_95.csv` — base de adesões ao decreto;
 - `dados_petrobras_gas/anuario_estatistico_anp.csv` — dados do anuário estatístico da ANP.
+- <img width="1487" height="687" alt="Captura de tela 2026-10-02 145822" src="https://github.com/user-attachments/assets/523947fb-e744-40b4-8af4-447790a98a30" />
+
 
 ### Análise complementar
 
