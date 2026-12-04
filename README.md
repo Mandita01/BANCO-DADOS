@@ -111,6 +111,7 @@ Perguntas para reflexão:
 - Base em CSV para análise e reprodução.
 
 ---
+<img width="1282" height="718" alt="Captura de tela 2026-10-02 144921" src="https://github.com/user-attachments/assets/9c5140d3-d769-4243-99f5-2c3de8a0ce36" />
 
 ![Captura de tela 2026-10-02 144921](https://github.com/Mandita01/Fonte_inf_BD/blob/main/Captura%20de%20tela%202026-10-02%20144921.png)
 
