@@ -284,6 +284,7 @@ Cruzando HORAS DE ESTUDO e PONTUAÇÃO NO EXAME para todos os 201 alunos
 #O que o gráfico mostra
 CORRELAÇÃO POSITIVA FORTE (r=0,77) Quanto maior o tempo de estudo, maior tende a ser a nota no exame.
 #Ganho Médio: A inclinação da reta (1,63) indica que cada 1 hora adicional de estudo está associada a um aumento médio de cerca de 1,63 ponto na nota final.
+<img width="1145" height="657" alt="image" src="https://github.com/user-attachments/assets/83121a25-1a7e-4903-bc7a-1343c46a694c" />
 
 ---
 ## 🚩 Mapa de localização das bandeiras
