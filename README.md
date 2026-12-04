@@ -3,6 +3,8 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mandita01/Fonte_inf_BD/main/Captura%20de%20tela%202026-10-03%20011355.png" alt="Capa da apresentação pessoal" width="900" />
 </p>
+<img width="1052" height="737" alt="Captura de tela 2026-10-02 221425" src="https://github.com/user-attachments/assets/17646c33-f613-4e36-99de-847d5f73ff23" />
+
 
 Este repositório reúne a atividade acadêmica desenvolvida por Renan, Jian e Amanda, com foco em análise de dados, visualização e interpretação de informações relevantes para a disciplina de Fonte de Informação e Banco de Dados.
 
