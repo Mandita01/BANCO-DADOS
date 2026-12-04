@@ -125,6 +125,7 @@ Perguntas para reflexão:
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mandita01/Fonte_inf_BD/main/Captura%20de%20tela%202026-10-02%20145013.png" alt="Captura de tela do projeto" width="900" />
 </p>
+<img width="1278" height="717" alt="Captura de tela 2026-10-02 145013" src="https://github.com/user-attachments/assets/2f62f208-2d72-4832-8048-4262fca4ddb1" />
 
 Perguntas para reflexão:
 - Quais insights são mais visíveis ao observar o conjunto completo dos gráficos?
