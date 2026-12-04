@@ -325,6 +325,13 @@ Certificado do Curso Power Bii
 <img width="1095" height="776" alt="image" src="https://github.com/user-attachments/assets/4b92190d-c2c1-448e-9e50-886dcf23b7ea" />
 
 ---
+### Dispersao-pim-industria-geral-sem-ajuste-x-com-ajuste.png
+<img width="1347" height="718" alt="image" src="https://github.com/user-attachments/assets/538dfbac-620a-401d-b65f-04fb11e81741" />
+
+### Dispersão - PIM Indústria Geral: sem ajuste x com ajuste sazonal
+
+<img width="1346" height="687" alt="image" src="https://github.com/user-attachments/assets/2c91643c-8bf4-4622-8a23-750f9d7562d9" />
+
 
 ## ✅ Conclusão
 
