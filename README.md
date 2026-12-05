@@ -337,7 +337,9 @@ Certificado do Curso Power Bii
 https://colab.research.google.com/drive/1TNo_Nt68GkAsxQBMmDdGiR-Hbw9QiTiM#scrollTo=71c55128&fullscreenOutput=true
 <img width="768" height="701" alt="image" src="https://github.com/user-attachments/assets/c561717f-bbba-4a3f-8144-c71324b51cc8" />
 <img width="717" height="277" alt="image" src="https://github.com/user-attachments/assets/bbddfd25-91fc-476d-b09f-906643a442b4" />
-
+<a href="https://colab.research.google.com/drive/1TNo_Nt68GkAsxQBMmDdGiR-Hbw9QiTiM" target="_blank" style="background-color:#F9AB00; color:black; padding:12px 20px; text-decoration:none; border-radius:8px; font-weight:bold;">
+  ▶ Abrir no Google Colab
+</a>
 
 ## ✅ Conclusão
 
